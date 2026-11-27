@@ -129,4 +129,11 @@ The MQ-135 sensor detects changes in gas concentration, while the DHT11 sensor m
 
 This project provides practical knowledge of sensor interfacing, microcontroller programming and embedded systems. It can also be further improved by adding wireless data monitoring, cloud connectivity and more accurate sensors.
 
+---
+## Team Members
+- Parth
+- Vidhi
+- Chhaya
+- Divyanshi
+
 ## THANK YOU
